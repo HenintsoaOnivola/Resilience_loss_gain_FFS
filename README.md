@@ -83,14 +83,6 @@ The scripts are written to be run section by section in RStudio. They set the wo
 4. **Pooling:** at each window step, the absolute deltas of all series in a capacity (or category) are summarised by their median, with food system categories weighted equally.
 5. **Signal:** Kendall's τ of the median |delta| over time. A positive τ means changes are growing, read as **resilience loss**. A negative τ means changes are shrinking, read as **resilience gain**. |τ| ≥ 0.4 is treated as a clear shift.
 6. **Robustness:** the analysis is repeated on balanced series only (series with a delta at every window step), to rule out effects of series entering late.
-
-There are two exceptions:
-
-- **Urbanization level:** observed every 5 years, so its windows are pairs of observations (2000–2005, …, 2020–2025) and only variance is used.
-- **Conflict:** months without recorded events are set to 0 over 2000–2025.
-
-The capacity linked to each food system category follows Table 1 of [Minoarivelo et al. (2025)](https://cgspace.cgiar.org/server/api/core/bitstreams/0413cd6e-8ca8-47c3-8786-50abebd03cf4/content).
-
 ---
 
 ## Requirements
@@ -115,8 +107,6 @@ install.packages(c(
 ```
 
 **Google Earth Engine:** an Earth Engine account is needed to run the scripts in `GEE_scripts/`.
-
-**Admin-2 boundaries:** the R scripts expect UNHCR admin-2 boundaries in `../admin2_boundaries`. These are not included in the repository. `Extract_data_food_env_consumer_outcomes.R` falls back to downloading simplified boundaries from the [UNHCR geoservices](https://gis.unhcr.org/arcgis/rest/services/core_v2/wrl_polbnd_adm2_a_unhcr/FeatureServer/0). The GEE scripts use [FAO GAUL 2015 level 2](https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level2).
 
 **IBTrACS cyclone tracks:** download `IBTrACS.since1980.list.v04r01.lines` (shapefile) from [NOAA NCEI](https://www.ncei.noaa.gov/products/international-best-track-archive) into `Data_Extraction_and_Processing/Cyclone_intensity_codes/`. It is excluded from the repository because of its size (> 100 MB).
 
@@ -147,26 +137,11 @@ ACLED_PASSWORD=your-acled-password
 
 The **processed** tables in `Data Collected 2000-2025/` are what `Compute_resilience.R` reads (about 20 MB in total):
 
-| Folder / file | Content | Spatial / temporal resolution |
-|---|---|---|
-| `Climate_env_2_processed/` | Cyclone intensity, floods (CCVI, 2015+), hot days, rainfall, SPEI-3 drought, wildfire | admin-2, monthly / quarterly |
-| `Conflict_Intensity_processed/` | Conflict intensity (ACLED) | admin-2, monthly |
-| `Demographic_data_processed/` | Population count, urbanization level, IDPs (DTM, IDMC) | admin-2 / national, annual or 5-yearly |
-| `faostat_processed/` | Production, fisheries, cereal trade and import dependency, livelihood (production) diversity | national, annual |
-| `cropland_processed/` | Cropland share (C3S land cover) | admin-2, annual |
-| `Access_data_processed/` | Road density (OpenStreetMap) | admin-2, annual (2008+) |
-| `worldbank_processed/` | WDI indicators and governance (WGI) | national, annual |
-| `Food_environment_processed/` | Food outlets, market structure, food prices, affordability, food safety | admin-2 / national |
-| `Consumer_behavior_processed/` | Coping strategies, dietary patterns, food preferences, nutrition practices | admin-2 / national |
-| `Food_system_outcomes_processed/` | Food security status (FAO, IPC / CH), nutrition, livelihoods, environmental and health outcomes | admin-2 / national |
-| `food_env_consumer_outcomes_long.csv` | All part-2 indicators in one long table | — |
-
 The full list of indicators, with descriptions, sources, resolution, coverage and the resilience capacity of each, is in `Data_Extraction_and_Processing/data_table_indicators_2000-2025.docx`.
 
 ### Not included (re-downloadable)
 
-Raw downloads are excluded because they are large (several GB in total, with single files over GitHub's 100 MB limit) and can all be re-created with the extraction scripts. This covers FAOSTAT bulk files, WDI bulk zip, ERA5-Drought NetCDFs, C3S land cover, GHS-SMOD rasters, WorldPop rasters, raw WFP / DTM files and the IBTrACS shapefile.
-
+Raw downloads are excluded because they are large (several GB in total, with single files over GitHub's 100 MB limit) and can all be re-created with the extraction scripts. 
 ### Data sources and terms of use
 
 The processed data are derived from third-party datasets, each under its own licence and terms of use. **Check each provider's terms before reusing or redistributing the data.** For ACLED in particular, see the [ACLED terms of use](https://acleddata.com/terms-of-use/) on sharing derived data.
@@ -198,28 +173,13 @@ The processed data are derived from third-party datasets, each under its own lic
 
 `Data_Extraction_and_Processing/outputs/`
 
-| File | Content |
-|---|---|
-| `resilience_signal_by_capacity.csv` | Kendall's τ by country × capacity × statistic |
-| `resilience_signal_by_capacity_balanced_series.csv` | Same, balanced series only |
-| `resilience_signal_by_category.csv` | Kendall's τ by country × category × statistic |
-| `resilience_signal_overall.csv` | Kendall's τ by country × statistic, all capacities pooled |
-| `resilience_signal_bamako_kati_urban_lens.csv` | Capacity-level τ for Bamako and Kati |
-| `delta_distributions_by_capacity.csv`, `delta_distributions_by_category.csv` | Median and quantiles of \|delta\| at each window step |
-| `rolling_window_statistics.csv.gz` | Variance, AC1 and skewness for every series and window |
-| `deltas_by_series.csv.gz` | Deltas for every series and window step |
-| `indicator_inventory.csv`, `indicator_selection_log.csv` | Indicators used, coverage and extraction details |
-| `resilience_findings.md` | Written summary of the findings |
-
-`Data_Extraction_and_Processing/figures/`: delta distributions by capacity (`fig1_*`) and by category (`fig2_*`), median |delta| by capacity (`fig3`), signal heatmap by category (`fig4`) and variance delta trends by capacity (`fig5`).
-
 ---
 
 ## Citation
 
 If you use this code or data, please cite:
 
-> Minoarivelo, H. O., Ouedraogo, Y. and Melly, B. (forthcoming). *Resilience gain and loss in frontier food systems: Mali, Mozambique and the Solomon Islands, 2000–2025.*
+> Minoarivelo, H. O., Ouedraogo, Y. and Melly, B. (forthcoming). *Resilience gain and loss in frontier food systems: Mali, Mozambique and the Solomon Islands*
 
 and the framework paper:
 
@@ -230,12 +190,8 @@ and the framework paper:
 ## Authors
 
 - **H. O. Minoarivelo**: data extraction, analysis and code
+- **Y. Ouedraogo**: data extraction
 - **A. Basel**: cyclone intensity code (with H. O. Minoarivelo)
-
-Developed under the CGIAR Climate Security work on frontier food systems.
 
 ---
 
-## Licence
-
-*To be added.* For example, [MIT](https://choosealicense.com/licenses/mit/) for the code and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the processed data, subject to the terms of the original data providers.
