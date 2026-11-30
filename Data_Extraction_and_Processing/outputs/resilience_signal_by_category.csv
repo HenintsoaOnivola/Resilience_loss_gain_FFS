@@ -1,0 +1,205 @@
+country,dimension,category,statistic,n_time,kendall_tau,p_value,first_median_abs,last_median_abs,signal
+MLI,Food supply chain,Agricultural production,autocorrelation,21,-0.552380952380952,0.000275524263034848,0.27952369872904,0.00929319664574096,resilience gain
+MLI,Food supply chain,Agricultural production,skewness,21,0.0666666666666667,0.698188279094312,0.39412888957688,0.816221888929287,no clear shift
+MLI,Food supply chain,Agricultural production,variance,21,0.371428571428572,0.0186760367512635,4.73677509728078e-06,0.0146271058532419,no clear shift
+MLI,External drivers,Climate and environmental hazards,autocorrelation,21,0.171428571428571,0.294490659058047,0.0282219691230291,0.0460687265526719,no clear shift
+MLI,External drivers,Climate and environmental hazards,skewness,21,0.590476190476191,8.48577752436963e-05,0.137959060572383,0.451983543743309,resilience loss
+MLI,External drivers,Climate and environmental hazards,variance,21,0.380952380952381,0.0156776055866028,0.0694553546227997,0.210975366888386,no clear shift
+MLI,External drivers,Conflict intensity exposure,autocorrelation,21,0.772202237950847,1.11681661675456e-06,8.04911692853239e-16,0.0410868979468614,resilience loss
+MLI,External drivers,Conflict intensity exposure,skewness,21,0.762609663566364,1.51416342742391e-06,2.66453525910038e-15,0.291954020887966,resilience loss
+MLI,External drivers,Conflict intensity exposure,variance,21,0.829757684257742,1.66940830417922e-07,3.12250225675825e-17,0.53062077824852,resilience loss
+MLI,Consumer behavior,"Coping strategies, including purchasing power",autocorrelation,21,0.180952380952381,0.2674910846902,0.119777590028472,0.240042962905152,no clear shift
+MLI,Consumer behavior,"Coping strategies, including purchasing power",skewness,21,-0.219047619047619,0.176325111069503,0.845682307421027,0.276127360001816,no clear shift
+MLI,Consumer behavior,"Coping strategies, including purchasing power",variance,21,-0.2,0.218597841434383,0.109498845295905,0.00266967616604039,no clear shift
+MLI,External drivers,Demographic change,autocorrelation,21,0.219047619047619,0.176325111069503,0.186363459497341,0.193566378848672,no clear shift
+MLI,External drivers,Demographic change,skewness,21,0.123809523809524,0.455043658006762,0.507453062178311,0.251730786531838,no clear shift
+MLI,External drivers,Demographic change,variance,21,0.171428571428571,0.294490659058047,0.000956555803562745,0.0150035081439791,no clear shift
+MLI,Consumer behavior,Dietary patterns,autocorrelation,21,-0.342857142857143,0.0307470429012387,1.2557012919578,1.26817481605534,no clear shift
+MLI,Consumer behavior,Dietary patterns,skewness,21,-0.00952380952380953,0.976219506055543,0.408248290464334,0.609343206738686,no clear shift
+MLI,Consumer behavior,Dietary patterns,variance,21,-0.390476190476191,0.013100682480341,0.177054011355741,0.00609386828160485,no clear shift
+MLI,Food system outcomes,Environmental outcomes,autocorrelation,21,0.257142857142857,0.110127722287282,0.158087225083632,1.17489084030277,no clear shift
+MLI,Food system outcomes,Environmental outcomes,skewness,21,-0.152380952380952,0.353643850233327,0.521484497733065,0.390290250308877,no clear shift
+MLI,Food system outcomes,Environmental outcomes,variance,21,0.142857142857143,0.385781433860545,5.88787267640563e-05,0.0464428656886538,no clear shift
+MLI,Food supply chain,Fisheries and aquaculture,autocorrelation,21,0.333333333333333,0.0359970039852138,0.0374150692223275,0.0881996649686603,no clear shift
+MLI,Food supply chain,Fisheries and aquaculture,skewness,21,0.238095238095238,0.140323001062048,0.0617226618206909,0.578339214000476,no clear shift
+MLI,Food supply chain,Fisheries and aquaculture,variance,21,0.2,0.218597841434383,0.0663269460514111,0.0237991584160727,no clear shift
+MLI,Food environment,Food affordability,autocorrelation,5,-0.4,0.483333333333333,0.20544902647311,0.308284808012078,no clear shift
+MLI,Food environment,Food affordability,skewness,5,-0.4,0.483333333333333,0.297932524449523,0.156806693729571,no clear shift
+MLI,Food environment,Food affordability,variance,5,-0.2,0.816666666666667,0.00332219071307701,0.0140872292898128,no clear shift
+MLI,Food environment,Food availability,autocorrelation,14,0.274725274725275,0.192507621759854,0.0564359058752955,0.0128161013390724,no clear shift
+MLI,Food environment,Food availability,skewness,14,0.220997848043932,0.272841563589449,0.408248290463744,0.408248290463613,no clear shift
+MLI,Food environment,Food availability,variance,14,0.574594404914223,0.00435806350797416,1.54074395550984e-33,0.00519701086956854,resilience loss
+MLI,Food supply chain,Food imports,autocorrelation,21,0.00952380952380953,0.976219506055544,0.387330978334498,0.311355336716152,no clear shift
+MLI,Food supply chain,Food imports,skewness,21,-0.152380952380952,0.353643850233327,0.632294476878886,0.00193782560494506,no clear shift
+MLI,Food supply chain,Food imports,variance,21,0.314285714285714,0.0487341804543393,0.0242993051929205,0.103077954051671,no clear shift
+MLI,Consumer behavior,Food preferences and norms,autocorrelation,6,0.2,0.719444444444445,0.301239860109618,1.20707667994089,no clear shift
+MLI,Consumer behavior,Food preferences and norms,skewness,6,-0.0666666666666667,1,1.08786934876419,0.257243877902347,no clear shift
+MLI,Consumer behavior,Food preferences and norms,variance,6,0.0666666666666667,1,0.0798729040513632,0.0794298013923138,no clear shift
+MLI,Food environment,Food prices,autocorrelation,21,-0.133333333333333,0.419594708068991,0.234915818433601,0.267592962739101,no clear shift
+MLI,Food environment,Food prices,skewness,21,-0.0952380952380953,0.570605499136106,0.484239584411127,0.405001065988475,no clear shift
+MLI,Food environment,Food prices,variance,21,0.190476190476191,0.242200375155393,0.034426250854916,0.0121843743408619,no clear shift
+MLI,Food environment,Food safety and quality,autocorrelation,21,0.133333333333333,0.419594708068991,0.0183235765271838,1.27985199478493,no clear shift
+MLI,Food environment,Food safety and quality,skewness,21,0.0285714285714286,0.881507823538253,0.0328693860125533,0.261498954430511,no clear shift
+MLI,Food environment,Food safety and quality,variance,21,-0.276190476190476,0.0851951293323546,2.22335531559101e-07,0.0239966032926387,no clear shift
+MLI,Food system outcomes,Food security status,autocorrelation,21,0.257142857142857,0.110127722287282,0.240250991439518,0.28375364333745,no clear shift
+MLI,Food system outcomes,Food security status,skewness,21,0.342857142857143,0.0307470429012393,0.0373550055077755,0.555225849842521,no clear shift
+MLI,Food system outcomes,Food security status,variance,21,0.180952380952381,0.2674910846902,0.0289281218573971,0.0942857142857654,no clear shift
+MLI,External drivers,Governance and institutional quality,autocorrelation,20,0.2,0.233266557107127,0.24528366398458,0.58188491194862,no clear shift
+MLI,External drivers,Governance and institutional quality,skewness,21,0.0571428571428571,0.742874104271325,0.342104763610826,0.602642522947116,no clear shift
+MLI,External drivers,Governance and institutional quality,variance,21,-0.342857142857143,0.0307470429012387,0.028278634994581,0.0730304471667892,no clear shift
+MLI,Food system outcomes,Health outcomes,autocorrelation,21,-0.00952380952380953,0.976219506055543,0.0634230569014488,1.10665819244237,no clear shift
+MLI,Food system outcomes,Health outcomes,skewness,21,-0.114285714285714,0.492074996719473,0.271491497481098,0.0292682436613031,no clear shift
+MLI,Food system outcomes,Health outcomes,variance,21,0.0666666666666667,0.698188279094312,1.09496288215233e-05,0.00310232637539018,no clear shift
+MLI,Food supply chain,Livelihood diversification,autocorrelation,21,0.0285714285714286,0.881507823538253,0.0840401736690582,0.0485644726058891,no clear shift
+MLI,Food supply chain,Livelihood diversification,skewness,21,0.0666666666666667,0.698188279094312,0.117535059223189,1.05826999311998,no clear shift
+MLI,Food supply chain,Livelihood diversification,variance,21,-0.104761904761905,0.530622163223057,0.000174634069910945,0.0662242982927182,no clear shift
+MLI,Food system outcomes,Livelihoods and income (economic outcomes),autocorrelation,21,-0.0952380952380953,0.570605499136106,0.510177755849234,0.30401374214408,no clear shift
+MLI,Food system outcomes,Livelihoods and income (economic outcomes),skewness,21,-0.190476190476191,0.242200375155392,0.519538865413992,0.160989183433993,no clear shift
+MLI,Food system outcomes,Livelihoods and income (economic outcomes),variance,21,0.628571428571429,2.29234721778049e-05,0.000882951465193741,0.0217257312360664,resilience loss
+MLI,External drivers,Market dependence and trade exposure,autocorrelation,21,0.0952380952380953,0.570605499136107,0.0800609979148219,0.311777263874525,no clear shift
+MLI,External drivers,Market dependence and trade exposure,skewness,21,0.0857142857142857,0.611932607272034,0.471049383300021,0.270025374372087,no clear shift
+MLI,External drivers,Market dependence and trade exposure,variance,21,-0.704761904761905,1.03302044282912e-06,0.593979190175634,0.00115567884745574,resilience gain
+MLI,Food environment,Market structure,skewness,12,0.242424242424242,0.310810013995778,0.408248290464333,0.531213694122897,no clear shift
+MLI,Food environment,Market structure,variance,12,-0.303030303030303,0.196949943382235,0.0379661016948545,0.0686851975971465,no clear shift
+MLI,Food environment,Market structure,autocorrelation,12,-0.515151515151515,0.0209803516313933,0.221265268642735,0.106949481922909,resilience gain
+MLI,Food system outcomes,Nutrition outcomes,autocorrelation,20,0.452631578947369,0.00474830985612607,1.32116539930394e-14,0.998625428903524,resilience loss
+MLI,Food system outcomes,Nutrition outcomes,skewness,20,0.389473684210526,0.0164060812688867,6.66133814775094e-15,0.435011935835886,no clear shift
+MLI,Food system outcomes,Nutrition outcomes,variance,20,0.831578947368421,2.27105712014009e-09,7.05531011217786e-16,0.0593929264288921,resilience loss
+MLI,Food supply chain,Transport and market connectivity,autocorrelation,14,0.054945054945055,0.829910303059485,0.0663010241033551,0.865148371670095,no clear shift
+MLI,Food supply chain,Transport and market connectivity,skewness,14,0.230769230769231,0.279179774333544,0.408248290464044,0.408248290463959,no clear shift
+MLI,Food supply chain,Transport and market connectivity,variance,14,-0.538461538461538,0.00674233873948656,0.177763680375867,0.00409914302580991,resilience gain
+MOZ,Food supply chain,Agricultural production,autocorrelation,21,-0.361904761904762,0.0221487132775343,0.236474616704725,0.0235915024632845,no clear shift
+MOZ,Food supply chain,Agricultural production,skewness,21,-0.0952380952380953,0.570605499136106,0.408248290463655,0.813858243567673,no clear shift
+MOZ,Food supply chain,Agricultural production,variance,21,0.133333333333333,0.419594708068991,0.000129298314699772,0.0260039093141907,no clear shift
+MOZ,External drivers,Climate and environmental hazards,autocorrelation,21,0.266666666666667,0.0970398259696863,0.0508626345022438,0.0508633816217515,no clear shift
+MOZ,External drivers,Climate and environmental hazards,skewness,21,0.342857142857143,0.0307470429012393,0.382435424413966,0.339342349664685,no clear shift
+MOZ,External drivers,Climate and environmental hazards,variance,21,0.371428571428572,0.0186760367512635,0.132328659240867,0.134854148549748,no clear shift
+MOZ,External drivers,Conflict intensity exposure,autocorrelation,21,0.810572535488777,3.19048485192421e-07,7.7715611723761e-16,0.034108305628451,resilience loss
+MOZ,External drivers,Conflict intensity exposure,skewness,21,0.762609663566364,1.51416342742391e-06,3.33066907387547e-15,0.355263468870547,resilience loss
+MOZ,External drivers,Conflict intensity exposure,variance,21,0.810572535488777,3.19048485192421e-07,4.85722573273506e-17,0.318649974998804,resilience loss
+MOZ,Consumer behavior,"Coping strategies, including purchasing power",autocorrelation,21,0.104761904761905,0.530622163223057,0.0465452448848217,0.170695974813359,no clear shift
+MOZ,Consumer behavior,"Coping strategies, including purchasing power",skewness,21,0.0190476190476191,0.928740741261734,0.299886895625976,0.417521000019951,no clear shift
+MOZ,Consumer behavior,"Coping strategies, including purchasing power",variance,21,0.476190476190476,0.00208374752058638,0.000631974790523725,0.00011203799256272,resilience loss
+MOZ,External drivers,Demographic change,autocorrelation,21,-0.0476190476190476,0.788420166128504,0.262672803406979,0.303509170787111,no clear shift
+MOZ,External drivers,Demographic change,skewness,21,-0.333333333333333,0.035997003985213,0.321667006277599,0.0318613371837776,no clear shift
+MOZ,External drivers,Demographic change,variance,21,-0.0952380952380953,0.570605499136106,9.29511704806434e-05,0.00432032816842158,no clear shift
+MOZ,Consumer behavior,Dietary patterns,autocorrelation,21,-0.133333333333333,0.419594708068991,1.0070371465242,0.463002560785602,no clear shift
+MOZ,Consumer behavior,Dietary patterns,skewness,21,0.00952380952380953,0.976219506055544,0.452269240593044,0.540611123447881,no clear shift
+MOZ,Consumer behavior,Dietary patterns,variance,21,0.0761904761904762,0.654498892178173,0.0452503719165965,0.00117210312155975,no clear shift
+MOZ,Food system outcomes,Environmental outcomes,autocorrelation,21,0.542857142857143,0.000363065176054223,0.138819749714059,0.844735417525407,resilience loss
+MOZ,Food system outcomes,Environmental outcomes,skewness,21,-0.0761904761904762,0.654498892178173,0.545075223824468,0.722642280498952,no clear shift
+MOZ,Food system outcomes,Environmental outcomes,variance,21,0.352380952380952,0.0261522563531749,0.000438878667449541,0.0307685766312528,no clear shift
+MOZ,Food supply chain,Fisheries and aquaculture,autocorrelation,21,0.190476190476191,0.242200375155393,0.0820165824728809,1.4070272632058,no clear shift
+MOZ,Food supply chain,Fisheries and aquaculture,skewness,21,-0.0190476190476191,0.928740741261734,0.757745939031299,0.264006515648119,no clear shift
+MOZ,Food supply chain,Fisheries and aquaculture,variance,21,0.0571428571428571,0.742874104271325,0.0011453505401975,0.0673380530496998,no clear shift
+MOZ,Food environment,Food affordability,autocorrelation,5,-0.2,0.816666666666667,0.885586888507846,0.208119080302003,no clear shift
+MOZ,Food environment,Food affordability,skewness,5,-0.4,0.483333333333333,0.55731096627676,0.454973936093851,no clear shift
+MOZ,Food environment,Food affordability,variance,5,0,1,0.000773304408861992,0.000643144260830991,no clear shift
+MOZ,Food environment,Food availability,autocorrelation,14,0.516483516483517,0.00975304326680804,0.0313009370519468,0.845466960479088,resilience loss
+MOZ,Food environment,Food availability,skewness,14,-0.538461538461538,0.00674233873948656,0.408248290463829,0.408248290463612,resilience gain
+MOZ,Food environment,Food availability,variance,14,0.353596556870291,0.0793504289663684,6.16297582203936e-33,7.64493447484238e-08,no clear shift
+MOZ,Food supply chain,Food imports,autocorrelation,21,0.152380952380952,0.353643850233328,0.0879280123964462,0.864732838957102,no clear shift
+MOZ,Food supply chain,Food imports,skewness,21,-0.0571428571428571,0.742874104271325,0.440020417116723,0.089598785213198,no clear shift
+MOZ,Food supply chain,Food imports,variance,21,0.333333333333333,0.0359970039852138,0.00272437785606688,0.0850174856351203,no clear shift
+MOZ,Consumer behavior,Food preferences and norms,autocorrelation,20,-0.378947368421053,0.0197844031062443,0.554325829929284,0.0323123412286803,no clear shift
+MOZ,Consumer behavior,Food preferences and norms,skewness,20,-0.2,0.233266557107126,0.35344679825016,0.00504993645512331,no clear shift
+MOZ,Consumer behavior,Food preferences and norms,variance,20,0.336842105263158,0.0397621367006886,0.0292739759627182,0.125849432955602,no clear shift
+MOZ,Food environment,Food prices,autocorrelation,21,0.190476190476191,0.242200375155393,0.253122184647263,0.327388361442546,no clear shift
+MOZ,Food environment,Food prices,skewness,21,-0.123809523809524,0.455043658006762,0.478221015603331,0.547808986011748,no clear shift
+MOZ,Food environment,Food prices,variance,21,0.647619047619048,1.12724802421305e-05,0.0664399822319893,0.00699601159809308,resilience loss
+MOZ,Food environment,Food safety and quality,autocorrelation,21,-0.104761904761905,0.530622163223057,0.115113567609307,1.10876054346526,no clear shift
+MOZ,Food environment,Food safety and quality,skewness,21,-0.133333333333333,0.419594708068991,0.0290005197549175,0.239631026847924,no clear shift
+MOZ,Food environment,Food safety and quality,variance,21,-0.304761904761905,0.0563640898118375,1.7396719772308e-06,0.0401083816473227,no clear shift
+MOZ,Food system outcomes,Food security status,autocorrelation,21,0.0571428571428571,0.742874104271325,1.21867190086615,0.679030629879654,no clear shift
+MOZ,Food system outcomes,Food security status,skewness,21,-0.171428571428571,0.294490659058047,0.779926583649198,0.295181359437621,no clear shift
+MOZ,Food system outcomes,Food security status,variance,21,0.390476190476191,0.0131006824803417,0.0962546755036428,0.309557667552369,no clear shift
+MOZ,External drivers,Governance and institutional quality,autocorrelation,20,-0.105263157894737,0.542422144891093,0.295406990147423,1.24295423424333,no clear shift
+MOZ,External drivers,Governance and institutional quality,skewness,21,-0.0571428571428571,0.742874104271325,0.0649225859957126,0.53801993480165,no clear shift
+MOZ,External drivers,Governance and institutional quality,variance,21,0,1,0.0911807622511784,0.089493048989,no clear shift
+MOZ,Food system outcomes,Health outcomes,autocorrelation,21,-0.0952380952380953,0.570605499136106,0.0180089385245013,1.10506872808771,no clear shift
+MOZ,Food system outcomes,Health outcomes,skewness,21,-0.171428571428571,0.294490659058047,0.0289946665704397,0.184530623133611,no clear shift
+MOZ,Food system outcomes,Health outcomes,variance,21,0.114285714285714,0.492074996719473,4.73428943119179e-06,0.0621178452958221,no clear shift
+MOZ,Food supply chain,Livelihood diversification,autocorrelation,21,-0.219047619047619,0.176325111069503,0.186618190760744,0.73061187346112,no clear shift
+MOZ,Food supply chain,Livelihood diversification,skewness,21,0.133333333333333,0.419594708068991,0.528734253379085,1.14339700449732,no clear shift
+MOZ,Food supply chain,Livelihood diversification,variance,21,0.0285714285714286,0.881507823538253,0.00277091632155069,0.130338821298766,no clear shift
+MOZ,Food system outcomes,Livelihoods and income (economic outcomes),autocorrelation,21,-0.123809523809524,0.455043658006762,0.26309489787671,0.321011720220472,no clear shift
+MOZ,Food system outcomes,Livelihoods and income (economic outcomes),skewness,21,0.180952380952381,0.2674910846902,0.232087382179314,0.757572633370739,no clear shift
+MOZ,Food system outcomes,Livelihoods and income (economic outcomes),variance,21,0.504761904761905,0.00102315960335519,0.000142230169050002,0.00172351857502387,resilience loss
+MOZ,External drivers,Market dependence and trade exposure,autocorrelation,21,0.0571428571428571,0.742874104271325,0.448037167578909,1.49336025152654,no clear shift
+MOZ,External drivers,Market dependence and trade exposure,skewness,21,0.104761904761905,0.530622163223057,0.775293135207442,0.258471254096613,no clear shift
+MOZ,External drivers,Market dependence and trade exposure,variance,21,-0.0666666666666667,0.698188279094312,0.00153447502269874,0.300359333503662,no clear shift
+MOZ,Food environment,Market structure,autocorrelation,11,0.0909090909090909,0.76115039281706,0.117996150302827,0.0931218497308619,no clear shift
+MOZ,Food environment,Market structure,skewness,11,-0.636363636363636,0.00570717091550425,0.49552205604951,0.66106705116986,resilience gain
+MOZ,Food environment,Market structure,variance,12,-0.272727272727273,0.249579521237507,0.0532608695651868,0.462554188187219,no clear shift
+MOZ,Food system outcomes,Nutrition outcomes,autocorrelation,20,0.378947368421053,0.019784403106244,0.0319303528647139,1.20563932883303,no clear shift
+MOZ,Food system outcomes,Nutrition outcomes,skewness,20,0.157894736842105,0.35139485817328,2.21433982261487e-13,0.020254769072759,no clear shift
+MOZ,Food system outcomes,Nutrition outcomes,variance,20,0.347368421052632,0.0336439472421612,2.42725761365192e-15,0.129286306985771,no clear shift
+MOZ,Food supply chain,Transport and market connectivity,autocorrelation,14,-0.0989010989010989,0.667174486232646,0.86552490524787,0.0472073375006547,no clear shift
+MOZ,Food supply chain,Transport and market connectivity,skewness,14,0.230769230769231,0.279179774333544,0.408248290463923,0.474232144190444,no clear shift
+MOZ,Food supply chain,Transport and market connectivity,variance,14,-0.692307692307692,0.000260017714134778,0.133766297296747,1.05941553453892e-07,resilience gain
+SLB,Food supply chain,Agricultural production,autocorrelation,21,0.0285714285714286,0.881507823538253,0.0632921296538371,0.00946629873163962,no clear shift
+SLB,Food supply chain,Agricultural production,skewness,21,-0.0476190476190476,0.788420166128504,0.298282732498061,0.815995119544679,no clear shift
+SLB,Food supply chain,Agricultural production,variance,21,0.608759587435071,0.000135396487472746,7.82585507114995e-47,0.0155620364226707,resilience loss
+SLB,External drivers,Climate and environmental hazards,autocorrelation,21,0.0380952380952381,0.834681923422734,0.0426334270288705,0.0432159793838944,no clear shift
+SLB,External drivers,Climate and environmental hazards,skewness,21,0.323809523809524,0.0419693445592106,0.185775740358627,0.370335890945049,no clear shift
+SLB,External drivers,Climate and environmental hazards,variance,21,0.190476190476191,0.242200375155393,0.0494766567598852,0.0481236338481157,no clear shift
+SLB,External drivers,Conflict intensity exposure,autocorrelation,21,0.566667356597392,0.000390325072441019,4.16333634234434e-16,0.026937710794434,resilience loss
+SLB,External drivers,Conflict intensity exposure,skewness,21,0.550782483869826,0.00055447031704524,2.66453525910038e-15,0.150268944021797,resilience loss
+SLB,External drivers,Conflict intensity exposure,variance,21,0.547294113636797,0.00061414116002564,2.77555756156289e-17,0.122747316815823,resilience loss
+SLB,Consumer behavior,"Coping strategies, including purchasing power",autocorrelation,21,0.0761904761904762,0.654498892178173,0.211176555746739,0.29525038787824,no clear shift
+SLB,Consumer behavior,"Coping strategies, including purchasing power",skewness,21,0.371428571428572,0.0186760367512635,0.0516919806607946,0.578108591096531,no clear shift
+SLB,Consumer behavior,"Coping strategies, including purchasing power",variance,21,0.0571428571428571,0.742874104271325,0.00563354491392784,0.0589076501985368,no clear shift
+SLB,External drivers,Demographic change,skewness,21,-0.2,0.218597841434383,0.331828605653428,0.248131138939599,no clear shift
+SLB,External drivers,Demographic change,variance,21,-0.161904761904762,0.32320887379094,1.57748343079943e-05,5.04934835038334e-05,no clear shift
+SLB,External drivers,Demographic change,autocorrelation,21,0.276190476190476,0.0851951293323554,0.231934613473199,0.158392017475368,no clear shift
+SLB,Consumer behavior,Dietary patterns,autocorrelation,21,0.104761904761905,0.530622163223057,0.203744285223638,0.484035211422591,no clear shift
+SLB,Consumer behavior,Dietary patterns,skewness,21,-0.114285714285714,0.492074996719473,0.63877346786025,0.941124213289415,no clear shift
+SLB,Consumer behavior,Dietary patterns,variance,21,0.219047619047619,0.176325111069503,0.052204761654492,0.0129092609915845,no clear shift
+SLB,Food system outcomes,Environmental outcomes,autocorrelation,21,0.114285714285714,0.492074996719473,0.113649985347468,0.846498575580704,no clear shift
+SLB,Food system outcomes,Environmental outcomes,skewness,21,0.142857142857143,0.385781433860545,0.408248290463396,0.408248290465903,no clear shift
+SLB,Food system outcomes,Environmental outcomes,variance,21,-0.295238095238095,0.0649335776983003,0.00350704005818716,0.0115602431547776,no clear shift
+SLB,Food supply chain,Fisheries and aquaculture,autocorrelation,21,-0.4,0.0108964748013964,0.601037802731414,0.444924407783545,resilience gain
+SLB,Food supply chain,Fisheries and aquaculture,skewness,21,0.114285714285714,0.492074996719473,0.283431259087491,1.52127720073535,no clear shift
+SLB,Food supply chain,Fisheries and aquaculture,variance,21,0.457142857142857,0.00325259234957054,0.0242389800780321,0.557806318296337,resilience loss
+SLB,Food environment,Food availability,autocorrelation,12,0.333333333333333,0.152590458988028,0.0128161013391165,0.210119851067775,no clear shift
+SLB,Food environment,Food availability,skewness,12,-0.0606060606060606,0.840588369642189,0.696923425058688,0.272724795279484,no clear shift
+SLB,Food environment,Food availability,variance,14,0.540801783997615,0.00891882889997774,0,0.0107899308627757,resilience loss
+SLB,Food supply chain,Food imports,autocorrelation,21,0.114285714285714,0.492074996719473,0.0723984491281214,0.16799713232466,no clear shift
+SLB,Food supply chain,Food imports,skewness,21,-0.133333333333333,0.419594708068991,0.129106898307772,0.233427725588716,no clear shift
+SLB,Food supply chain,Food imports,variance,21,0.0761904761904762,0.654498892178173,0.0346109408481584,0.0156396493490895,no clear shift
+SLB,Consumer behavior,Food preferences and norms,autocorrelation,20,0.263157894736842,0.112604127064798,0.091777887506844,0.571245954014395,no clear shift
+SLB,Consumer behavior,Food preferences and norms,skewness,20,0.0842105263157895,0.630798946258977,0.620791513046885,0.316628486710715,no clear shift
+SLB,Consumer behavior,Food preferences and norms,variance,20,0.2,0.233266557107127,0.00897910871829477,0.0609404162231282,no clear shift
+SLB,Food environment,Food prices,autocorrelation,21,0.133333333333333,0.419594708068991,0.246613517245041,0.255136074093513,no clear shift
+SLB,Food environment,Food prices,skewness,21,-0.304761904761905,0.0563640898118375,0.537998536395743,0.614705019142007,no clear shift
+SLB,Food environment,Food prices,variance,21,-0.0952380952380953,0.570605499136106,0.000253820158159849,0.00750321983631261,no clear shift
+SLB,Food environment,Food safety and quality,autocorrelation,21,0.142857142857143,0.385781433860545,0.258924841399748,1.37499794838796,no clear shift
+SLB,Food environment,Food safety and quality,skewness,21,0.0190476190476191,0.928740741261734,0.235584459507796,0.000795411606647892,no clear shift
+SLB,Food environment,Food safety and quality,variance,21,-0.171428571428571,0.294490659058047,0.000909297547347878,0.0034173254003541,no clear shift
+SLB,Food system outcomes,Food security status,autocorrelation,21,0.0571428571428571,0.742874104271325,0.83333333333337,0.368433466577556,no clear shift
+SLB,Food system outcomes,Food security status,skewness,21,0.171428571428571,0.294490659058047,0.46968025398294,0.735178718301104,no clear shift
+SLB,Food system outcomes,Food security status,variance,21,0.333333333333333,0.0359970039852138,0.00417742824718094,0.00999339260738135,no clear shift
+SLB,External drivers,Governance and institutional quality,autocorrelation,20,-0.210526315789474,0.208628397813867,0.33359386647041,1.10163183837335,no clear shift
+SLB,External drivers,Governance and institutional quality,skewness,21,0.00952380952380953,0.976219506055544,0.400950621862056,0.29489230946598,no clear shift
+SLB,External drivers,Governance and institutional quality,variance,21,-0.161904761904762,0.32320887379094,0.480240237721275,0.0976950172842079,no clear shift
+SLB,Food system outcomes,Health outcomes,autocorrelation,21,-0.2,0.218597841434383,0.0138157699503549,1.12137155506983,no clear shift
+SLB,Food system outcomes,Health outcomes,skewness,21,-0.152380952380952,0.353643850233327,0.106126291682994,0.22605057241116,no clear shift
+SLB,Food system outcomes,Health outcomes,variance,21,-0.276190476190476,0.0851951293323546,2.10555060880576e-06,0.0514033336123794,no clear shift
+SLB,Food supply chain,Livelihood diversification,autocorrelation,21,-0.228571428571429,0.157566937046342,0.350223977917905,0.632354085604323,no clear shift
+SLB,Food supply chain,Livelihood diversification,skewness,21,-0.0571428571428571,0.742874104271325,0.421807694278446,0.0605429336282904,no clear shift
+SLB,Food supply chain,Livelihood diversification,variance,21,-0.161904761904762,0.32320887379094,0.0847711694475472,0.0496026782963086,no clear shift
+SLB,Food system outcomes,Livelihoods and income (economic outcomes),autocorrelation,21,-0.0761904761904762,0.654498892178173,0.0471767284666021,0.281572099200459,no clear shift
+SLB,Food system outcomes,Livelihoods and income (economic outcomes),skewness,21,0.133333333333333,0.419594708068991,0.222238990699558,0.15419387819284,no clear shift
+SLB,Food system outcomes,Livelihoods and income (economic outcomes),variance,21,0.0190476190476191,0.928740741261734,0.0166440228006405,0.00981832742323847,no clear shift
+SLB,External drivers,Market dependence and trade exposure,autocorrelation,10,0.0666666666666667,0.861800595238095,0.417711941101006,0.572992660808573,no clear shift
+SLB,External drivers,Market dependence and trade exposure,skewness,10,0.244444444444444,0.38071979717813,0.425714103717909,1.16673197999978,no clear shift
+SLB,External drivers,Market dependence and trade exposure,variance,10,-0.466666666666667,0.0725501543209877,0.0727110332761987,0.00678217909492438,resilience gain
+SLB,Food environment,Market structure,autocorrelation,9,0.111111111111111,0.761414241622575,1.34947608643188e-13,0.865148371670094,no clear shift
+SLB,Food environment,Market structure,skewness,9,-0.0555555555555556,0.919455467372134,0.408248290463925,0.533541029057511,no clear shift
+SLB,Food environment,Market structure,variance,9,-0.111111111111111,0.761414241622575,0.563515730898197,0.0197050845253024,no clear shift
+SLB,Food system outcomes,Nutrition outcomes,autocorrelation,20,0.231578947368421,0.164976406363606,0.03181503833546,1.05014194852861,no clear shift
+SLB,Food system outcomes,Nutrition outcomes,skewness,20,-0.0315789473684211,0.872841459863942,0.816496580927726,0.158082596703889,no clear shift
+SLB,Food system outcomes,Nutrition outcomes,variance,20,0.147368421052632,0.385857151315126,0.000334658921889557,0.7263277843837,no clear shift
+SLB,Food supply chain,Transport and market connectivity,autocorrelation,14,-0.142857142857143,0.518252858459332,0.0585699620492359,0.0139039591529078,no clear shift
+SLB,Food supply chain,Transport and market connectivity,skewness,14,0.230769230769231,0.279179774333544,0.408248290464059,0.814312013886601,no clear shift
+SLB,Food supply chain,Transport and market connectivity,variance,14,0.120879120879121,0.590639635111361,2.46519032881574e-32,7.49044213453589e-08,no clear shift
