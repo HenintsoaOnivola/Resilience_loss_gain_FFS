@@ -1,0 +1,10 @@
+capacity,statistic,kendall_tau,p_value,n_time,n_series,signal
+Absorptive,autocorrelation,0.37,0.019,21,35,no clear shift
+Absorptive,skewness,0.4,0.011,21,35,loss
+Absorptive,variance,0.66,0,21,36,loss
+Adaptive,autocorrelation,0.3,0.061,21,14,no clear shift
+Adaptive,skewness,0.26,0.103,21,14,no clear shift
+Adaptive,variance,-0.44,0.005,21,16,gain
+Transformative,autocorrelation,0.34,0.03,21,14,no clear shift
+Transformative,skewness,0.14,0.365,21,14,no clear shift
+Transformative,variance,-0.5,0.002,21,16,gain
