@@ -1,6 +1,6 @@
 ###############################################################################
 # Resilience loss and gain in frontier food systems
-# Computing resilience over time 
+# Computing resilience over time - Figure 2 of resilience_framework.pdf
 #
 #   A. time series of all indicators of a resilience capacity / category
 #   B. time-series statistics (variance, lag-1 autocorrelation, skewness) in
@@ -21,7 +21,10 @@
 #     6 years holding two consecutive observations, overlapping by one observation
 #     (2000-2005, 2005-2010, ...). Only the variance can be computed from 2 points;
 #     autocorrelation and skewness are left out for this indicator.
-#   - Conflict intensity: months without conflict data are set to 0 over 2000-2025.
+#   - Conflict intensity: months without conflict data are set to 0 from the start of
+#     ACLED coverage of each country (zero_fill_start): 2000 for Mali and Mozambique,
+#     2021 for Solomon Islands (ACLED coverage of the Solomon Islands starts in 2021).
+#     Months before the start of coverage are left missing.
 # Output  : ./outputs (tables), ./figures (png), ./outputs/resilience_findings.md
 ###############################################################################
 
@@ -144,6 +147,8 @@ if (length(unknown)) warning("Categories not in the capacity map (section 1): ",
 agg_rule  <- c(IDP_number = "max", normalized_fatality = "sum")      # default: mean
 # event-based monthly series: months missing from the file mean "no event" -> 0
 zero_fill <- c("normalized_fatality")
+# first year of ACLED coverage per country: zeros are only filled from this year on
+zero_fill_start <- c(MLI = 2000, MOZ = 2000, SLB = 2021)
 
 country_cols <- c("iso3", "country_iso3", "country", "Area", "country_name", "unit_id")
 # column names in the table are matched exactly, then ignoring case, then allowing one
@@ -197,8 +202,8 @@ extract_one <- function(s) {
   rule <- if (s$column %in% names(agg_rule)) agg_rule[[s$column]] else "mean"
   out <- out[, .(value = switch(rule, max = max(value), sum = sum(value), mean(value))), by = .(country, unit, t)]
   if (s$column %in% zero_fill && freq > 1 && nrow(out)) {
-    # every month of year_min-year_max without a record = no conflict = 0
-    grid <- out[, CJ(unit = unique(unit), t = round(seq(year_min, year_max + 1 - 1 / freq, by = 1 / freq), 4)), by = country]
+    # every month from the start of coverage to year_max without a record = no conflict = 0
+    grid <- out[, CJ(unit = unique(unit), t = round(seq(max(year_min, zero_fill_start[[country[1]]]), year_max + 1 - 1 / freq, by = 1 / freq), 4)), by = country]
     out <- merge(grid, out, by = c("country", "unit", "t"), all.x = TRUE)
     out[is.na(value), value := 0]
   }
@@ -498,7 +503,7 @@ nod <- inventory_ind[n_units_with_stats == 0, .(indicators = paste(unique(indica
 lines <- c(lines, "## Caveat",
            sprintf("With %d years of data there are %d overlapping windows and %d time stamps of deltas: a Kendall tau must reach about %.2f (p < 0.05) to be statistically clear. Signals are indicative, not conclusive.",
                    year_max - year_min + 1, length(win_starts), length(win_starts) - 1, crit_tau(length(win_starts) - 1)),
-           "Exceptions: urbanization level (5-year time step) uses windows of two consecutive observations (2000-2005, 2005-2010, ...), so only its variance is analysed and its deltas exist at 2010, 2015, 2020 and 2025; conflict intensity months without records are set to 0.",
+           "Exceptions: urbanization level (5-year time step) uses windows of two consecutive observations (2000-2005, 2005-2010, ...), so only its variance is analysed and its deltas exist at 2010, 2015, 2020 and 2025; conflict intensity months without records are set to 0 from the start of ACLED coverage (2000 for MLI and MOZ, 2021 for SLB).",
            "Windows overlap by 4 of 5 years, so consecutive deltas are not independent: Kendall p-values are optimistic. The |tau| >= 0.4 rule is kept as the signal criterion.",
            "Robustness: several indicators only start after 2005 (OpenStreetMap 2008, IPC/CH and DTM 2014, floods 2015 ...), which changes which series make up the distributions over time. The 'series present throughout' taus (resilience_signal_by_capacity_balanced_series.csv) use only series with a delta at every time stamp; signals that hold there are not caused by series entering late.",
            if (win_years < 4) paste0("With ", win_years, "-year windows an annual series has ", win_years, " points per window: lag-1 autocorrelation cannot be estimated (fewer than 3 pairs), so the autocorrelation results only come from the quarterly and monthly series (climate hazards, climate risk, conflict, IDPs). Skewness of ", win_years, " points is bounded (|skewness| <= 0.71) and very noisy.") else "", "")
