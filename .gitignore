@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+# Only track the README, this file, the code folder and the
+# processed data. Everything else in the project root is ignored.
+# ---------------------------------------------------------------
+/*
+!/README.md
+!/.gitignore
+!/Data_Extraction_and_Processing/
+!/Data Collected 2000-2025/
+
+# ---- credentials and R session files ----
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ---- Office lock / temp files ----
+~$*
+~WRL*.tmp
+
+# ---- large inputs that can be re-downloaded ----
+Data_Extraction_and_Processing/Cyclone_intensity_codes/IBTrACS*/
+
+# ---- raw downloads in the data folder (large; re-created by the scripts) ----
+Data Collected 2000-2025/Climate_env_2_raw/raw_spei_era5_drought/
+Data Collected 2000-2025/c3s_lc/
+Data Collected 2000-2025/faostat/
+Data Collected 2000-2025/raw_food_env_outcomes/
+Data Collected 2000-2025/Urbanization_dynamics/
+Data Collected 2000-2025/World_pop_data/
+Data Collected 2000-2025/IDPs/
+Data Collected 2000-2025/IDMC_raw/
+Data Collected 2000-2025/Access_data/
+
+# keep the (smaller) raw GEE exports, needed to re-run the formatting steps
+# without Earth Engine; remove the line below to exclude them too
+# Data Collected 2000-2025/Climate_env_2_raw/
+
+# ---- generic large / binary formats ----
+*.nc
+*.tif
+*.zip
